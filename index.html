@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nave</title>
+    <!--Bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!--Hoja de estilo-->
+    <link rel="stylesheet" href="style.css">
+    <!--Iconos-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--Tipografía Manrop-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--Navegación-->
+    <header class="navbar navbar-expand-lg navbar-dark text-light fixed-top">
+        <div class="container element">   
+            <a href="#" class="navbar-brand text-light"><img src="Assets/logo_NAVE.svg" alt="Logo NAVE" width="100" height="40" class="d-inline-block align-text-top"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav">
+                    <li class="nav-item p-2">
+                        <a class="nav-link text-light hover" href="#somos">Somos</a>
+                    </li>
+                    <li class="nav-item p-2">
+                        <a class="nav-link text-light hover" href="#calendario">Programación</a>
+                    </li>
+                    <li class="nav-item p-2">
+                        <a class="nav-link text-light hover" href="#galeria">Galería</a>
+                    </li>
+                    <li class="nav-item p-2">
+                        <a class="nav-link text-light hover" href="#newsletter">Newsletter</a>
+                    </li>
+                </ul>
+            </nav>
+        </div> 
+    </header>
+    <!--Banner-->
+    <div id="banner"> 
+        <h2 class="h2blanco">Convocatoria Residencia NAVE 2026</h2>
+        <p class="pbanner">Postula desde el 6 al 20 de octubre 2025</p>
+        <button class="btn-banner">POSTULA AQUÍ</button>
+    </div>
+    <main class="container">
+    <!--Somos-->
+         <section id="somos" class="row gx-lg-5 g-4 mt-5 mb-5 d-flex align-items-center">
+            <article class="col-lg-5 col-md-6 col-sm-12 order-2 order-lg-1">
+                <img class="w-100" alt="Fechada de edificio de NAVE" src="Assets/Somos.jpg">
+            </article>
+            <article class="col-lg-7 col-md-6 col-sm-12 order-1 order-lg-2">
+                <h2>Somos</h2>
+                <p>NAVE es el primer Centro de Creación y Residencia Artística dedicado a las Artes Vivas en Latinoamérica. Somos un proyecto de la Fundación Artístico Patrimonio Creativo. Se ubica en el Barrio Yungay, en el corazón de la ciudad de Santiago de Chile, en una casona patrimonial recuperada por el reconocido arquitecto chileno Smiljan Radic.</p>
+            </article>
+        </section>
+    <!--Programación-->
+        <section id="calendario">
+            <h2 class="text-center mt-3">Programación Octubre</h2>
+            <section class="row g-4 mt-3 mb-5">
+                <card class="col-lg-4 col-md-6 col-sm-12">
+                    <img class="w-100" alt="Bailarín" src="Assets/Programacion1.jpg">
+                    <div class="infocard">
+                        <div>
+                            <h2>Pérdida y asfixia, una práctica compartida</h2>
+                            <p>Jueves 09 de octubre a las 10 hrs.<br>Viernes 17 de octubre a las 12 hrs.</p>
+                        </div>
+                        <button>INSCRÍBETE</button>
+                    </div>
+                </card>
+                <card class="col-lg-4 col-md-6 col-sm-12">
+                    <img class="w-100" alt="Participantes de workshop teatral" src="Assets/Programacion2.jpg">
+                    <div class="infocard">
+                        <div>
+                            <h2>Being together</h2>
+                            <p>Viernes 10 de octubre a las 10 hrs.</p>
+                        </div>
+                        <button>INSCRÍBETE</button>
+                    </div>
+                </card>
+                <card class="col-lg-4 col-md-6 col-sm-12">
+                    <img class="w-100" alt="Actriz con máscara de la tirana" src="Assets/Programacion3.jpg">
+                    <div class="infocard">
+                        <div>
+                            <h2>Danzotea ¡Bailemos swing y rock n' roll!</h2>
+                            <p>Viernes 10 de octubre a las 10 hrs.</p>
+                        </div>
+                        <button>INSCRÍBETE</button>
+                    </div>
+                </card>
+            </section>
+        </section>
+    </main>
+    <!--Galería-->
+    <section id="galeria">
+        <h2 class="text-light">Residencia 2024</h2>
+        <div id="carouselExampleIndicators" class="carousel slide mt-4">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+            <img src="Assets/Galeria1.jpg" class="d-block w-100" alt="Registros de residencia 2024">
+            </div>
+            <div class="carousel-item">
+            <img src="Assets/Galeria2.jpg" class="d-block w-100" alt="Registros de residencia 2024">
+            </div>
+            <div class="carousel-item">
+            <img src="Assets/Galeria3.jpg" class="d-block w-100" alt="Registros de residencia 2024">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+        </div>
+    </section>
+    <!--Newsletter-->
+    <section id="newsletter" class="mt-5">
+        <h2>Newsletter</h2>
+        <p>Regístrate a nuestro newsletter y no te pierdas nuestras actividades.</p>
+        <section id="form">
+                <label>Nombre:</label>
+                <input type="text"> <br>
+                <label>Email:</label>
+                <input type="email"> <br>
+                <button>INSCRÍBETE</button>
+            </section>
+    </section>
+    <!--Footer-->
+    <footer>
+        <a href="#"><img src="Assets/isotipo_NAVE.svg" alt="Isotipo de NAVE" width="100" height="40" class="d-none d-lg-inline-block align-text-top"></a>
+        <small>Libertad #430, Santiago de Chile / Metro Cumming o Metro Quinta Normal.</small>
+        <div>
+            <a target="_blank" href="https://www.instagram.com/centro_nave" target="_blank"><i class="bi bi-instagram"></i></a>
+            <a target="_blank" href="https://open.spotify.com/show/4sIh86WNLvcSXcWCboUhdR" target="_blank"><i class="bi bi-spotify"></a></i></a>
+        </div>
+    </footer>
+</body>
+</html>
